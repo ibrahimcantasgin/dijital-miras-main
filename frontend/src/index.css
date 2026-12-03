@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* AK-02: Tüm alan ve düğmelerde görünür odak halkası */
+  *:focus-visible {
+    outline: 2px solid #0f766e;
+    outline-offset: 2px;
+  }
+
+  /* AK-06: 360px genişliğe kadar yatay kaydırma yok */
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+}

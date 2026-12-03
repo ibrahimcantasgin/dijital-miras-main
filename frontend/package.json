@@ -1,0 +1,32 @@
+{
+  "name": "dijital-miras-frontend",
+  "version": "1.0.0",
+  "description": "Dijital Miras: Sıfır Bilgi Dijital Miras Kasası — React İstemcisi ve İstemci Kriptografi Modülü",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "hash-wasm": "^4.11.0",
+    "lucide-react": "^0.453.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^6.27.0",
+    "secrets.js-grempe": "^2.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.2",
+    "@vitest/coverage-v8": "^2.1.4",
+    "autoprefixer": "^10.4.20",
+    "jsdom": "^25.0.1",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}

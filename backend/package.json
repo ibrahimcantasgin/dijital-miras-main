@@ -1,0 +1,34 @@
+{
+  "name": "dijital-miras-backend",
+  "version": "1.0.0",
+  "description": "Dijital Miras: Sıfır Bilgi Dijital Miras Kasası — REST API ve Dead Man's Switch Servisi",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "argon2": "^0.40.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.13",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.4",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.4"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "app": {
+    "name": "Dijital Miras",
+    "tagline": "Sıfır Bilgi Dijital Miras Kasası",
+    "legalDisclaimer": "Önemli Hukuki Uyarı: Bu platform yasal vasiyetname yerine geçmez, resmi ölüm tespiti yapmaz ve mirasçılık belgesi düzenlemez. Tüm dijital varlıklarınız tarayıcınızda AES-256-GCM ile şifrelenir.",
+    "masterPasswordWarning": "Ana parolanız sunucuya gönderilmez ve kurtarılamaz. Parolanızı unutmanız halinde kasanıza erişilemez.",
+    "claimPasswordWarning": "Bu parola sunucuya gönderilmez ve kurtarılamaz. Kasa içeriğini çözmek için bu parolayı saklayın.",
+    "webCryptoUnsupported": "Tarayıcınız gerekli kriptografi özelliklerini (Web Crypto: AES-GCM, RSA-OAEP, SHA-256) desteklemiyor. Güvenliğiniz için kasa ve varlık işlemleri devre dışı bırakıldı."
+  },
+  "roles": {
+    "KASA_SAHIBI": "Kasa Sahibi",
+    "MIRASCI": "Mirasçı",
+    "GUVENILIR_KISI": "Güvenilir Kişi",
+    "SISTEM_YONETICISI": "Sistem Yöneticisi"
+  },
+  "nav": {
+    "kasalarim": "Kasalarım",
+    "mirascilar": "Mirasçılar",
+    "guvenilirKisiler": "Güvenilir Kişiler",
+    "yasamKaniti": "Yaşam Kanıtı",
+    "guvenlik": "Güvenlik",
+    "taleplerim": "Taleplerim",
+    "acikTalepler": "Açık talepler",
+    "denetimGunlugu": "Denetim Günlüğü",
+    "yardim": "Yardım",
+    "cikis": "Çıkış Yap"
+  },
+  "statuses": {
+    "TASLAK": "TASLAK",
+    "HAZIR": "HAZIR",
+    "ONAY_SURECINDE": "ONAY SÜRECİNDE",
+    "TALEBE_ACIK": "TALEBE AÇIK",
+    "YOK": "YETKİ YOK",
+    "AKTIF": "AKTİF",
+    "GERI_ALINDI": "GERİ ALINDI",
+    "DAGITIM_BEKLIYOR": "Bekliyor",
+    "DAGITILDI": "Teslim edildi",
+    "GECERSIZ": "Geçersiz",
+    "PARCA_BEKLIYOR": "PARÇA BEKLİYOR",
+    "ERISIME_HAZIR": "ERİŞİME HAZIR",
+    "IPTAL": "İPTAL"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur.",
+    "invalidEmail": "Geçerli bir e-posta adresi girin.",
+    "shortPassword": "Parola en az 12 karakter olmalıdır.",
+    "passwordMismatch": "Parolalar birbiriyle eşleşmiyor.",
+    "consentRequired": "Devam etmek için aydınlatma metnini onaylayın.",
+    "assetTooLarge": "Varlık boyutu en fazla 1 MB olabilir. Daha küçük bir dosya veya metin seçin.",
+    "invalidThreshold": "Eşik değeri 2 ≤ K ≤ N ≤ 10 koşulunu sağlamalıdır.",
+    "kGreaterThanN": "K, N'den büyük olamaz (2 ≤ K ≤ N).",
+    "wrongVaultShare": "Bu parça kodu seçtiğiniz talebin kasasına ait değil.",
+    "oldVersionShare": "Bu parça geçersiz kılınmış bir sürüme ait.",
+    "invalidShareFormat": "Parça kodu biçimi geçersiz. Parça kartındaki kodu eksiksiz yapıştırın veya kart dosyasını yükleyin."
+  },
+  "assetTypes": {
+    "hesap": "Hesap",
+    "kripto": "Kripto notu",
+    "belge": "Belge",
+    "not": "Not"
+  },
+  "help": {
+    "kb1": {
+      "title": "KB-1: Kasa Kurulum Yardımı",
+      "body": "1) Kasalarım ekranından yeni kasa oluşturun. 2) En az 1 dijital varlık ekleyin (varlıklar cihazınızda AES-256-GCM ile şifrelenir). 3) Mirasçılar ekranından en az 1 mirasçı ekleyin ve erişim yetkisini AKTİF yapın. 4) Güvenilir Kişiler ekranından 2 ile 10 arası güvenilir kişi ekleyip K/N eşiğini belirleyin, parça kartlarını indirip elden/güvenli kanalla ilettikten sonra 'Teslim edildi' olarak işaretleyin. Tüm adımlar tamamlandığında kasanız otomatik olarak HAZIR durumuna geçer."
+    },
+    "kb2": {
+      "title": "KB-2: Yaşam Kanıtı Yardımı",
+      "body": "Kasanız HAZIR durumdayken belirlediğiniz aralık (30, 60, 90 veya 180 gün) içinde onay vermezseniz 30 günlük kademeli onay süreci başlar. 0., 7., 14., 21. ve 28. günlerde e-posta hatırlatması alırsınız. Herhangi bir aşamada (kasa TALEBE AÇIK olsa dahi) ana parolanızla 'Hayattayım — Süreci Durdur' diyerek süreci iptal edebilir, açık talepleri kapatıp sunulmuş parçaları silebilirsiniz."
+    },
+    "kb3": {
+      "title": "KB-3: Mirasçı Erişim Rehberi",
+      "body": "E-postanıza gelen 6 haneli tek kullanımlık kod (OTP, 10 dk geçerli) ile giriş yapın. Yetkiniz AKTİF ve kasa TALEBE AÇIK ise en az 12 karakterlik bir Talep Parolası belirleyerek erişim talebi oluşturun. Güvenilir kişiler eşik sayıda (K) geçerli parça sunduğunda talep ERİŞİME HAZIR olur; talep parolanızı girerek parçaları tarayıcınızda birleştirip kasa içeriğini çözebilirsiniz."
+    },
+    "kb4": {
+      "title": "KB-4: Parça Sunma Rehberi",
+      "body": "Kasa sahibinin size teslim ettiği parça kartını güvenle saklayın. Bir miras erişim talebi açıldığında e-posta bildirimi alırsınız. OTP ile giriş yapıp ilgili talebi seçin, parça kodunu yapıştırın veya kart dosyasını yükleyin. Parçanız tarayıcınızda talebin açık anahtarıyla şifrelenerek iletilir; sunucu parçanızı düz metin olarak görmez."
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "errors": {
+    "GENEL_HATA": "İşlem sırasında beklenmeyen bir hata oluştu. Lütfen daha sonra tekrar deneyin.",
+    "GECERSIZ_ISTEK": "Gönderilen bilgiler eksik veya geçersiz. Lütfen alanları kontrol edip tekrar deneyin.",
+    "OTURUM_GEREKLI": "Bu işlem için oturum açmanız gerekiyor.",
+    "OTURUM_SURESI_DOLDU": "Oturum süreniz hareketsizlik nedeniyle sona erdi. Lütfen yeniden giriş yapın.",
+    "YETKISIZ_ERISIM": "Bu işlem için yetkiniz bulunmuyor.",
+    "KASA_YETKISIZ": "Bu kasa için erişim yetkiniz bulunmuyor.",
+    "HESAP_KILITLI": "Çok fazla başarısız deneme yapıldı. Lütfen 15 dakika sonra tekrar deneyin.",
+    "GIRIS_BASARISIZ": "E-posta adresi veya parola hatalı. Bilgilerinizi kontrol edip tekrar deneyin.",
+    "EPOSTA_DOGRULANMADI": "Devam etmek için önce e-posta adresinizi doğrulamanız gerekiyor.",
+    "DOGRULAMA_BAGLANTISI_GECERSIZ": "Doğrulama bağlantısı geçersiz veya süresi dolmuş. Yeni bir doğrulama e-postası isteyin.",
+    "AYDINLATMA_ONAYI_GEREKLI": "Devam etmek için aydınlatma metnini onaylayın.",
+    "YENI_AYDINLATMA_ONAYI_GEREKLI": "Güncellenen aydınlatma metnini onaylamanız gerekiyor.",
+    "KISA_PAROLA": "Parola en az 12 karakter olmalıdır.",
+    "KASA_BULUNAMADI": "İstenen kasa bulunamadı.",
+    "KASA_KILITLI": "Önce yaşam kanıtınızı onaylayın. Onay süreci veya talep aşamasındaki kasada değişiklik yapılamaz.",
+    "VARLIK_COK_BUYUK": "Varlık boyutu en fazla 1 MB olabilir. Daha küçük bir içerik seçin.",
+    "GECERSIZ_IV": "Şifreleme başlangıç vektörü (IV) geçersiz. İşlemi tarayıcıdan tekrar deneyin.",
+    "MIRASCI_ZATEN_KAYITLI": "Bu e-posta zaten kayıtlı.",
+    "MIRASCI_BULUNAMADI": "Mirasçı kaydı bulunamadı.",
+    "GUVENILIR_KISI_ZATEN_KAYITLI": "Bu e-posta zaten güvenilir kişi olarak kayıtlı.",
+    "GUVENILIR_KISI_LIMIT": "En fazla 10 güvenilir kişi eklenebilir.",
+    "GECERSIZ_ESIK": "Eşik değeri 2 ≤ K ≤ N ≤ 10 koşulunu sağlamalıdır.",
+    "PARCA_BULUNAMADI": "Anahtar parçası kaydı bulunamadı.",
+    "GECERSIZ_ARALIK": "Yaşam kanıtı aralığı yalnızca 30, 60, 90 veya 180 gün olabilir.",
+    "MEVCUT_PAROLA_HATALI": "Mevcut ana parolanız hatalı. Eski parolanız geçerliliğini koruyor.",
+    "OTP_GECERSIZ": "Doğrulama kodu hatalı veya süresi dolmuş. Yeni bir kod isteyin.",
+    "KASA_TALEBE_ACIK_DEGIL": "Bu kasa için miras süreci açık değil.",
+    "ACIK_TALEP_MEVCUT": "Bu süreç için zaten açık bir erişim talebiniz bulunuyor.",
+    "TALEP_BULUNAMADI": "Erişim talebi bulunamadı.",
+    "TALEP_ACIK_DEGIL": "Bu talep artık açık değil.",
+    "ESKI_ANAHTAR_SURUMU": "Bu parça geçersiz kılınmış bir sürüme ait.",
+    "PARCA_ZATEN_SUNULDU": "Bu parça bu talep için zaten sunuldu.",
+    "PARCA_DOGRULANAMADI": "Parça doğrulanamadı. Kodu ve parça kartını kontrol edip tekrar deneyin.",
+    "ERISIM_KOSULLARI_SAGLANMADI": "Erişim koşulları sağlanmadı: {gecerli} / {esik} parça.",
+    "TALEP_SAHIP_IPTAL": "Talep kasa sahibi tarafından iptal edildi.",
+    "SMTP_GONDERIM_HATASI": "E-posta iletilemedi. Lütfen daha sonra yeniden gönder seçeneğini deneyin."
+  },
+  "messages": {
+    "KAYIT_BASARILI": "Kayıt başvurunuz alındı. E-posta adresinize gönderilen doğrulama bağlantısını açarak hesabınızı etkinleştirin.",
+    "DOGRULAMA_BASARILI": "E-posta adresiniz doğrulandı. Şimdi giriş yapabilirsiniz.",
+    "OTP_GONDERILDI": "E-posta adresiniz sistemde kayıtlıysa 10 dakika geçerli 6 haneli giriş kodu gönderildi.",
+    "VARLIK_KAYDEDILDI": "Varlık şifrelenerek kaydedildi.",
+    "PARCA_TESLIM_EDILDI": "Parça teslim edildi olarak işaretlendi.",
+    "YASAM_KANITI_ONAYLANDI": "Yaşam kanıtınız onaylandı. Kasa yeniden HAZIR durumda.",
+    "PAROLA_DEGISTIRILDI": "Ana parolanız güncellendi ve diğer oturumlarınız kapatıldı.",
+    "PARCA_SUNULDU": "Parçanız alındı. Talep: {gecerli} / {esik}"
+  },
+  "emails": {
+    "EPOSTA_DOGRULAMA": {
+      "subject": "Dijital Miras — E-posta Adresinizi Doğrulayın",
+      "text": "Merhaba,\n\nDijital Miras hesabınızı etkinleştirmek için aşağıdaki tek kullanımlık bağlantıyı açın:\n{dogrulamaLinki}\n\nBu bağlantı 24 saat geçerlidir. Bu işlemi siz yapmadıysanız bu iletiyi dikkate almayın.\n\nAydınlatma Metni: {aydinlatmaLinki}",
+      "html": "<p>Merhaba,</p><p>Dijital Miras hesabınızı etkinleştirmek için aşağıdaki tek kullanımlık bağlantıya tıklayın:</p><p><a href=\"{dogrulamaLinki}\">E-posta Adresimi Doğrula</a></p><p>Bu bağlantı 24 saat geçerlidir. Bu işlemi siz yapmadıysanız bu iletiyi dikkate almayın.</p><p><small><a href=\"{aydinlatmaLinki}\">KVKK Aydınlatma Metni</a></small></p>"
+    },
+    "PORTAL_OTP": {
+      "subject": "Dijital Miras — Tek Kullanımlık Giriş Kodunuz",
+      "text": "Merhaba,\n\nDijital Miras portalına giriş yapmak için tek kullanımlık doğrulama kodunuz:\n\n{otpKodu}\n\nBu kod 10 dakika geçerlidir ve yalnızca bir kez kullanılabilir. Kodu kimseyle paylaşmayın.",
+      "html": "<p>Merhaba,</p><p>Dijital Miras portalına giriş yapmak için tek kullanımlık doğrulama kodunuz:</p><h2 style=\"letter-spacing:4px;\">{otpKodu}</h2><p>Bu kod <strong>10 dakika</strong> geçerlidir ve yalnızca bir kez kullanılabilir. Kodu kimseyle paylaşmayın.</p>"
+    },
+    "MIRASCI_BILGILENDIRME": {
+      "subject": "Dijital Miras — Bir Dijital Kasaya Mirasçı Olarak Eklendiniz",
+      "text": "Merhaba,\n\nE-posta adresiniz, {sahipEposta} adresli kasa sahibi tarafından Dijital Miras platformundaki bir dijital kasaya (Kasa Kodu: {kisaKod}) alıcı (mirasçı) olarak kaydedilmiştir.\n\nAmacımız yalnızca kasa sahibinin belirlediği koşullar gerçekleştiğinde size bildirim iletmektir. Bu ileti hiçbir kasa içeriği veya parola barındırmaz. Platform yasal vasiyetname yerine geçmez ve resmi ölüm tespiti yapmaz.\n\nKişisel verilerinizin işlenmesine ilişkin KVKK Aydınlatma Metni: {aydinlatmaLinki}",
+      "html": "<p>Merhaba,</p><p>E-posta adresiniz, <strong>{sahipEposta}</strong> adresli kasa sahibi tarafından Dijital Miras platformundaki bir dijital kasaya (Kasa Kodu: <strong>{kisaKod}</strong>) alıcı (mirasçı) olarak kaydedilmiştir.</p><p>Amacımız yalnızca kasa sahibinin belirlediği koşullar gerçekleştiğinde size bildirim iletmektir. Bu ileti hiçbir kasa içeriği veya parola barındırmaz. Platform yasal vasiyetname yerine geçmez ve resmi ölüm tespiti yapmaz.</p><p><a href=\"{aydinlatmaLinki}\">KVKK Aydınlatma Metni</a></p>"
+    },
+    "GUVENILIR_KISI_BILGILENDIRME": {
+      "subject": "Dijital Miras — Güvenilir Kişi Olarak Belirlendiniz",
+      "text": "Merhaba,\n\nE-posta adresiniz, {sahipEposta} adresli kasa sahibi tarafından Dijital Miras platformundaki {kisaKod} kodlu kasa için Güvenilir Kişi olarak kaydedilmiştir.\n\nAnahtar parçanız güvenlik gereği e-posta ile gönderilmez; kasa sahibi tarafından size doğrudan teslim edilen parça kartını güvenle saklayın. İleride bir miras erişim talebi oluştuğunda yalnızca bilgilendirme e-postası alacaksınız.\n\nKişisel verilerinizin işlenmesine ilişkin KVKK Aydınlatma Metni: {aydinlatmaLinki}",
+      "html": "<p>Merhaba,</p><p>E-posta adresiniz, <strong>{sahipEposta}</strong> adresli kasa sahibi tarafından Dijital Miras platformundaki <strong>{kisaKod}</strong> kodlu kasa için <strong>Güvenilir Kişi</strong> olarak kaydedilmiştir.</p><p>Anahtar parçanız güvenlik gereği e-posta ile gönderilmez; kasa sahibi tarafından size doğrudan teslim edilen parça kartını güvenle saklayın. İleride bir miras erişim talebi oluştuğunda yalnızca bilgilendirme e-postası alacaksınız.</p><p><a href=\"{aydinlatmaLinki}\">KVKK Aydınlatma Metni</a></p>"
+    },
+    "YASAM_KANITI_HATIRLATMA": {
+      "subject": "Dijital Miras — Yaşam Kanıtı Onayı Gerekli ({kademe}. Gün — {kisaKod})",
+      "text": "Merhaba,\n\n{kisaKod} kodlu dijital kasanız için belirlediğiniz yaşam kanıtı aralığı dolmuştur. 30 günlük kademeli onay sürecinin {kademe}. günü hatırlatmasıdır (kalan süre: {kalanGun} gün).\n\nOnay vermezseniz {sonTarih} tarihinde kasa yetkili mirasçıların erişim talebine açılacaktır. Süreci hemen durdurmak için hesabınıza ana parolanızla giriş yapıp Yaşam Kanıtı sayfasından onay verin:\n{panelLinki}\n\nNot: Güvenlik gereği bu bağlantı tek başına onay sağlamaz; ana parolanızla yeniden doğrulama gereklidir.",
+      "html": "<p>Merhaba,</p><p><strong>{kisaKod}</strong> kodlu dijital kasanız için belirlediğiniz yaşam kanıtı aralığı dolmuştur. 30 günlük kademeli onay sürecinin <strong>{kademe}. günü</strong> hatırlatmasıdır (kalan süre: <strong>{kalanGun} gün</strong>).</p><p>Onay vermezseniz <strong>{sonTarih}</strong> tarihinde kasa yetkili mirasçıların erişim talebine açılacaktır. Süreci hemen durdurmak için hesabınıza ana parolanızla giriş yapıp Yaşam Kanıtı sayfasından onay verin:</p><p><a href=\"{panelLinki}\">Yaşam Kanıtı Sayfasına Git</a></p><p><small>Güvenlik gereği bu bağlantı tek başına onay sağlamaz; ana parolanızla yeniden doğrulama gereklidir.</small></p>"
+    },
+    "KASA_TALEBE_ACILDI": {
+      "subject": "Dijital Miras — Kasa Erişim Talebine Açıldı ({kisaKod})",
+      "text": "Merhaba,\n\n{sahipEposta} adresli kasa sahibine ait {kisaKod} kodlu kasa için 30 günlük yaşam kanıtı onay süreci onaysız tamamlanmıştır. Kasa şu an TALEBE AÇIK durumdadır.\n\nKasa içeriğine erişim otomatik olarak açılmaz; Mirasçı Portalına e-posta doğrulama kodunuzla giriş yaparak erişim talebi oluşturabilir ve güvenilir kişilerin eşik sayıda anahtar parçası sunmasını başlatabilirsiniz:\n{portalLinki}\n\nKVKK Aydınlatma Metni: {aydinlatmaLinki}",
+      "html": "<p>Merhaba,</p><p><strong>{sahipEposta}</strong> adresli kasa sahibine ait <strong>{kisaKod}</strong> kodlu kasa için 30 günlük yaşam kanıtı onay süreci onaysız tamamlanmıştır. Kasa şu an <strong>TALEBE AÇIK</strong> durumdadır.</p><p>Kasa içeriğine erişim otomatik olarak açılmaz; Mirasçı Portalına giriş yaparak erişim talebi oluşturabilirsiniz:</p><p><a href=\"{portalLinki}\">Mirasçı Portalına Git</a></p><p><small><a href=\"{aydinlatmaLinki}\">KVKK Aydınlatma Metni</a></small></p>"
+    },
+    "TALEP_OLUSTURULDU_SAHIP": {
+      "subject": "Dijital Miras — Kasanız İçin Miras Erişim Talebi Oluşturuldu ({kisaKod})",
+      "text": "Merhaba,\n\n{kisaKod} kodlu kasanız için yetkili bir mirasçı tarafından miras erişim talebi oluşturulmuştur.\n\nBu talep hatalı veya erken ise hemen hesabınıza ana parolanızla giriş yaparak Yaşam Kanıtı sayfasından süreci iptal edebilirsiniz:\n{panelLinki}",
+      "html": "<p>Merhaba,</p><p><strong>{kisaKod}</strong> kodlu kasanız için yetkili bir mirasçı tarafından miras erişim talebi oluşturulmuştur.</p><p>Bu talep hatalı veya erken ise hemen hesabınıza ana parolanızla giriş yaparak Yaşam Kanıtı sayfasından süreci iptal edebilirsiniz:</p><p><a href=\"{panelLinki}\">Süreci Durdur</a></p>"
+    },
+    "TALEP_OLUSTURULDU_GUVENILIR": {
+      "subject": "Dijital Miras — Anahtar Parçası Sunma Talebi ({kisaKod})",
+      "text": "Merhaba,\n\nGüvenilir kişi olarak atandığınız {kisaKod} kodlu kasa (Anahtar Sürümü: v{anahtarSurumu}) için açık bir miras erişim talebi oluşturuldu.\n\nElinizdeki parça kartını sunmak için Güvenilir Kişi Portalına e-posta doğrulama kodunuzla giriş yapabilirsiniz:\n{portalLinki}\n\nBu ileti parça değeri veya kasa içeriği barındırmaz.",
+      "html": "<p>Merhaba,</p><p>Güvenilir kişi olarak atandığınız <strong>{kisaKod}</strong> kodlu kasa (Anahtar Sürümü: <strong>v{anahtarSurumu}</strong>) için açık bir miras erişim talebi oluşturuldu.</p><p>Elinizdeki parça kartını sunmak için Güvenilir Kişi Portalına giriş yapabilirsiniz:</p><p><a href=\"{portalLinki}\">Anahtar Parçası Sun</a></p><p><small>Bu ileti parça değeri veya kasa içeriği barındırmaz.</small></p>"
+    },
+    "TALEP_ERISIME_HAZIR": {
+      "subject": "Dijital Miras — Erişim Talebiniz Hazır ({kisaKod})",
+      "text": "Merhaba,\n\n{kisaKod} kodlu kasa için oluşturduğunuz erişim talebinde gerekli eşik sayıda ({esik}) geçerli anahtar parçası sunuldu. Talebiniz ERİŞİME HAZIR durumundadır.\n\nMirasçı Portalına giriş yapıp talep parolanızı girerek kasa içeriğini tarayıcınızda çözebilirsiniz:\n{portalLinki}",
+      "html": "<p>Merhaba,</p><p><strong>{kisaKod}</strong> kodlu kasa için oluşturduğunuz erişim talebinde gerekli eşik sayıda (<strong>{esik}</strong>) geçerli anahtar parçası sunuldu. Talebiniz <strong>ERİŞİME HAZIR</strong> durumundadır.</p><p>Mirasçı Portalına giriş yapıp talep parolanızı girerek kasa içeriğini tarayıcınızda çözebilirsiniz:</p><p><a href=\"{portalLinki}\">Kasa İçeriğini Görüntüle</a></p>"
+    },
+    "SUREC_SAHIP_IPTAL": {
+      "subject": "Dijital Miras — Miras Süreci Kasa Sahibi Tarafından Durduruldu ({kisaKod})",
+      "text": "Merhaba,\n\n{kisaKod} kodlu kasanın sahibi yaşam kanıtını onaylayarak onay sürecini durdurmuştur. Kasa yeniden HAZIR duruma alınmış, açık erişim talepleri iptal edilmiş ve sunulmuş anahtar parçaları sistemden silinmiştir.",
+      "html": "<p>Merhaba,</p><p><strong>{kisaKod}</strong> kodlu kasanın sahibi yaşam kanıtını onaylayarak onay sürecini durdurmuştur. Kasa yeniden <strong>HAZIR</strong> duruma alınmış, açık erişim talepleri iptal edilmiş ve sunulmuş anahtar parçaları sistemden silinmiştir.</p>"
+    },
+    "KASA_ILK_GORUNTULEME_SAHIP": {
+      "subject": "Dijital Miras — Kasa İçeriği İlk Kez Görüntülendi ({kisaKod})",
+      "text": "Merhaba,\n\n{kisaKod} kodlu kasanız için erişime hazır hale gelen talep kapsamında şifreli kasa paketi yetkili mirasçı tarafından ilk kez görüntülendi ({zaman}).\n\nSonraki erişimleri durdurmak istiyorsanız hesabınıza giriş yapıp yaşam kanıtını onaylayabilirsiniz.",
+      "html": "<p>Merhaba,</p><p><strong>{kisaKod}</strong> kodlu kasanız için erişime hazır hale gelen talep kapsamında şifreli kasa paketi yetkili mirasçı tarafından ilk kez görüntülendi (<strong>{zaman}</strong>).</p><p>Sonraki erişimleri durdurmak istiyorsanız hesabınıza giriş yapıp yaşam kanıtını onaylayabilirsiniz.</p>"
+    }
+  }
+}

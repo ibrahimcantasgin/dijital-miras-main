@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.env
+nginx/certs/*.pem
+*.log
+.DS_Store

@@ -1,0 +1,16 @@
+# İzlenebilirlik Matrisi (Use-Case → FR / BR / NFR / Dİ → Kod & Test)
+
+| Use-Case | İsterler & İş Kuralları | Backend / DB | Frontend | Testler |
+|---|---|---|---|---|
+| **UC-01 Hesap Oluştur** | FR-4.1.1..4.1.5, NFR-5.2.1..5.2.2, NFR-5.2.11, Dİ-6.1.6..6.1.7, Dİ-6.1.11 | `auth.routes.js`, `rateLimit.js`, `emailNormalize.js`, `01_schema.sql` (`kullanici`, `aydinlatma_onayi`) | `RegisterPage.jsx`, `LoginPage.jsx`, `VerifyEmailPage.jsx`, `ConsentModal.jsx`, `crypto/kdf.js` | `crypto.test.js`, `core.test.js`, `e2e.test.js` |
+| **UC-02 Dijital Kasa Oluştur** | FR-4.2.1, FR-4.2.6, BR-10, Dİ-6.1.1 | `vault.routes.js`, `shortCode.js`, `01_schema.sql` (`dijital_kasa`) | `VaultsPage.jsx`, `crypto/aes.js`, `crypto/index.js` | `crypto.test.js`, `e2e.test.js` |
+| **UC-03 Dijital Varlık Ekle** | FR-4.2.2..4.2.7, BR-09, BR-10, NFR-5.1.1, Dİ-6.1.1, Dİ-6.1.9 | `vault.routes.js`, `vaultStateService.js`, `01_schema.sql` (`dijital_varlik`) | `AddAssetPage.jsx`, `crypto/aes.js` | `crypto.test.js` (1000 IV, 1MB+1B, p95<500ms), `e2e.test.js` |
+| **UC-04 Mirasçı Belirle** | FR-4.3.1..4.3.4, FR-4.3.7, BR-01, BR-02, BR-09, Dİ-6.1.8, Dİ-6.1.11 | `heir.routes.js`, `mailService.js`, `01_schema.sql` (`mirasci`) | `HeirsPage.jsx` | `core.test.js`, `e2e.test.js` |
+| **UC-05 Kasa Erişim Yetkisi Ata** | FR-4.3.4..4.3.7, BR-01, BR-02, BR-10 | `heir.routes.js`, `vaultStateService.js`, `01_schema.sql` (`erisim_yetkisi`) | `HeirsPage.jsx`, `ConfirmModal.jsx` | `e2e.test.js` |
+| **UC-06 Anahtar Parçalarını Dağıt** | FR-4.4.1..4.4.10, BR-01, BR-03, BR-04, BR-09, BR-10, BR-13, Dİ-6.1.3 | `shares.routes.js`, `01_schema.sql` (`guvenilir_kisi`, `anahtar_parcasi`) | `GuardiansPage.jsx`, `crypto/shamir.js` | `crypto.test.js` (K/N alt kümeler), `e2e.test.js` |
+| **UC-07 Yaşam Kanıtı Onayla** | FR-4.5.1..4.5.11, BR-05..BR-09, NFR-5.1.4, NFR-5.2.6, NFR-5.3.3, Dİ-6.1.3..6.1.4 | `dmsService.js`, `lifeProof.routes.js`, `02_roles.sql` (`dm_cron`), `index.js` (`node-cron`) | `LifeProofPage.jsx` | `e2e.test.js` (saat simülasyonu, SMTP 451, 5 ileti, iptal & silme) |
+| **UC-08 Güvenlik Ayarlarını Yapılandır** | FR-4.6.1..4.6.5, BR-05, BR-09 | `security.routes.js`, `auth.js` (`oturum_surumu`) | `SecurityPage.jsx`, `crypto/kdf.js`, `crypto/aes.js` | `e2e.test.js` |
+| **UC-09 Miras Erişim Talebi Oluştur** | FR-4.7.1..4.7.7, BR-02, BR-07, BR-11, Dİ-6.1.3, Dİ-6.1.7 | `auth.routes.js` (OTP), `claim.routes.js`, `01_schema.sql` (`miras_erisim_talebi`) | `LoginPage.jsx` (OTP), `HeirVaultsPage.jsx`, `crypto/rsa.js` | `crypto.test.js`, `e2e.test.js` |
+| **UC-10 Kasa İçeriğini Görüntüle** | FR-4.9.1..4.9.7, BR-07, NFR-5.1.2, NFR-5.2.5 | `claim.routes.js` (`/package`, `/report-invalid-share`, `/viewed`) | `HeirClaimsPage.jsx`, `ClaimViewPage.jsx`, `crypto/rsa.js`, `crypto/shamir.js`, `crypto/aes.js` | `crypto.test.js` (GCM bozulma, p95<500ms), `e2e.test.js` |
+| **UC-11 Anahtar Parçası Sun** | FR-4.8.1..4.8.10, BR-04, BR-07, Dİ-6.1.2 | `guardian.routes.js`, `01_schema.sql` (`parca_sunumu`) | `GuardianClaimsPage.jsx`, `crypto/shamir.js`, `crypto/rsa.js` | `e2e.test.js` |
+| **UC-12 Denetim Günlüğünü Görüntüle** | FR-4.10.1..4.10.4, BR-12, NFR-5.2.3, NFR-5.2.7, Dİ-6.1.5, Dİ-6.1.10 | `admin.routes.js`, `auditService.js`, `02_roles.sql` (`dm_app`) | `AuditLogPage.jsx` | `e2e.test.js` (403 matrisi & UPDATE/DELETE yetki hatası) |
